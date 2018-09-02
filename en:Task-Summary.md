@@ -1,0 +1,1 @@
+Please refer to [the orientation slides](https://www.slideshare.net/wba-initiative/wba-hackathon-2018-orientation).
