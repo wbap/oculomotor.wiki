@@ -10,7 +10,7 @@ You can use any model following the constraint.
 
 However, as it may be hard to have an image with too little constraint, a specific sample has been implemented with reference to brain anatomy. Below is the wiring diagram connecting modules with BriCA.
 
-! [Sample wiring diagram] (https://github.com/wbap/oculomotor/blob/master/doc/images/samplecircuit0.png)
+![Sample wiring diagram](https://user-images.githubusercontent.com/11871187/44955226-f0c7b400-aeea-11e8-9ad2-d6a0a2dccdb3.png)
 
 # BriCA
 
