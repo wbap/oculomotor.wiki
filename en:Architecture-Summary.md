@@ -1,4 +1,4 @@
-# Constraint based on the Architecture of the Brain
+# Constraint based on the architecture of the brain
 
 In this hackathon, the constraint is to use the following modules: Cortex: Accumulator model, BG: to adjust threshold values, SC: to adjust output.
 
